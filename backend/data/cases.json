@@ -1,0 +1,49 @@
+{
+  "cases": [
+    {
+      "id": "case_001",
+      "title": "Hypertension with Poor Control",
+      "chief_complaint": "Persistent headache and dizziness for 3 days",
+      "present_illness": "62-year-old male with a 10-year history of hypertension. Reports inconsistent medication adherence over the past month due to feeling well. Blood pressure measured at 178/105 mmHg today. Experiences throbbing headache predominantly in the occipital region, occasional dizziness upon standing, and mild blurred vision.",
+      "past_history": "Hypertension diagnosed 10 years ago. Type 2 diabetes mellitus diagnosed 5 years ago. No known surgical history.",
+      "current_medications": ["Nifedipine 30mg QD", "Metformin 500mg BID", "Aspirin 100mg QD"],
+      "allergies": ["Penicillin"]
+    },
+    {
+      "id": "case_002",
+      "title": "Diabetes with Dizziness",
+      "chief_complaint": "Recurrent episodes of dizziness and fatigue for 1 week",
+      "present_illness": "55-year-old female with type 2 diabetes for 8 years. Reports multiple episodes of dizziness, sweating, and fatigue, typically occurring before lunch. Recent HbA1c is 6.2%. She recently increased her glibenclamide dose on her own. Blood pressure 145/92 mmHg.",
+      "past_history": "Type 2 diabetes mellitus. Hypertension diagnosed 3 years ago. Dyslipidemia.",
+      "current_medications": ["Glibenclamide 5mg BID", "Amlodipine 5mg QD", "Atorvastatin 20mg QN"],
+      "allergies": []
+    },
+    {
+      "id": "case_003",
+      "title": "Elderly Polypharmacy",
+      "chief_complaint": "Nausea, muscle weakness, and irregular heartbeat for 5 days",
+      "present_illness": "78-year-old male with multiple chronic conditions. Reports progressive nausea, muscle weakness, and feeling his heart skipping beats. Recent blood work shows elevated creatinine and low potassium. He has been taking 8 different medications daily.",
+      "past_history": "Congestive heart failure. Chronic kidney disease stage 3. Atrial fibrillation. Osteoarthritis. Depression.",
+      "current_medications": ["Furosemide 40mg BID", "Digoxin 0.125mg QD", "Warfarin 3mg QD", "Lisinopril 10mg QD", "Metoprolol 50mg BID", "Omeprazole 20mg QD", "Sertraline 50mg QD", "Acetaminophen 500mg PRN"],
+      "allergies": ["Sulfonamides"]
+    },
+    {
+      "id": "case_004",
+      "title": "Fever and Cough Differential",
+      "chief_complaint": "Fever and productive cough for 5 days",
+      "present_illness": "45-year-old female presents with 5 days of progressive fever (max 39.2°C), productive cough with yellowish sputum, and right-sided chest pain worsened by breathing. She reports night sweats and mild shortness of breath. No recent travel or known TB exposure.",
+      "past_history": "Asthma diagnosed in childhood, well-controlled with inhaler. No other significant history.",
+      "current_medications": ["Salbutamol inhaler PRN"],
+      "allergies": ["Aspirin"]
+    },
+    {
+      "id": "case_005",
+      "title": "Chest Pain Emergency Triage",
+      "chief_complaint": "Sudden onset chest pain for 2 hours",
+      "present_illness": "58-year-old male presents to emergency with sudden onset severe crushing chest pain radiating to the left arm and jaw, associated with profuse sweating and nausea. Pain started 2 hours ago while at rest. He rates pain 8/10. Vital signs: BP 160/95, HR 110, RR 22, SpO2 94%.",
+      "past_history": "Hyperlipidemia for 10 years. Smoker (1 pack/day for 30 years). Father had MI at age 60.",
+      "current_medications": ["Rosuvastatin 10mg QN"],
+      "allergies": []
+    }
+  ]
+}
