@@ -1,8 +1,22 @@
+import json
+import numpy as np
 from fastapi import APIRouter, HTTPException
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel
 from services.pipeline import run_pipeline, get_task
 
 router = APIRouter()
+
+
+class NumpyEncoder(json.JSONEncoder):
+    def default(self, obj):
+        if isinstance(obj, np.floating):
+            return float(obj)
+        if isinstance(obj, np.integer):
+            return int(obj)
+        if isinstance(obj, np.ndarray):
+            return obj.tolist()
+        return super().default(obj)
 
 
 class AnalyzeRequest(BaseModel):
@@ -24,4 +38,5 @@ def get_analysis_status(task_id: str):
     task = get_task(task_id)
     if task is None:
         raise HTTPException(status_code=404, detail="Task not found")
-    return {"task_id": task_id, **task}
+    data = {"task_id": task_id, **task}
+    return JSONResponse(content=json.loads(json.dumps(data, cls=NumpyEncoder)))
