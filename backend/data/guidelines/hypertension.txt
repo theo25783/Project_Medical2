@@ -1,0 +1,8 @@
+ACC/AHA 2017 Hypertension Guidelines Key Recommendations:
+- Stage 2 hypertension (>=140/90): Initiate pharmacotherapy with two first-line agents.
+- First-line agents: ACE inhibitors, ARBs, calcium channel blockers, thiazide diuretics.
+- Blood pressure target: <130/80 mmHg for most adults.
+- Non-adherence to medication is a common cause of resistant hypertension.
+- Lifestyle modifications: sodium restriction, DASH diet, weight loss, physical activity.
+- In patients with diabetes and hypertension, ACE inhibitors or ARBs are preferred.
+- Combination therapy is recommended when single agent fails to achieve target.

@@ -1,0 +1,51 @@
+{
+  "rules": [
+    {
+      "id": "pregnancy_contraindication",
+      "name": "Pregnancy Contraindication",
+      "description": "Block drugs contraindicated in pregnancy",
+      "type": "contraindication",
+      "drugs": ["warfarin", "atorvastatin", "rosuvastatin", "lisinopril", "amlodipine"],
+      "condition": "pregnancy",
+      "severity": "critical",
+      "message": "This drug is contraindicated during pregnancy."
+    },
+    {
+      "id": "allergy_check",
+      "name": "Allergy Cross-Check",
+      "description": "Block drugs matching patient allergy list",
+      "type": "allergy",
+      "severity": "critical",
+      "message": "Patient has documented allergy to this drug class."
+    },
+    {
+      "id": "anticoagulant_combination",
+      "name": "Anticoagulant Combination Warning",
+      "description": "Warn when multiple anticoagulants/antiplatelets are combined",
+      "type": "drug_combination",
+      "drugs": ["warfarin", "aspirin"],
+      "severity": "high",
+      "message": "Combined anticoagulant and antiplatelet therapy increases bleeding risk."
+    },
+    {
+      "id": "digoxin_hypokalemia",
+      "name": "Digoxin-Hypokalemia Risk",
+      "description": "Flag digoxin use with potassium-depleting drugs",
+      "type": "drug_interaction",
+      "trigger_drug": "furosemide",
+      "affected_drug": "digoxin",
+      "severity": "high",
+      "message": "Furosemide may cause hypokalemia, increasing digoxin toxicity risk."
+    },
+    {
+      "id": "max_dose_nifedipine",
+      "name": "Nifedipine Max Dose",
+      "description": "Nifedipine should not exceed 120mg/day",
+      "type": "dosage_limit",
+      "drug": "nifedipine",
+      "max_daily_mg": 120,
+      "severity": "medium",
+      "message": "Nifedipine dose exceeds recommended maximum of 120mg/day."
+    }
+  ]
+}

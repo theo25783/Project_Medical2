@@ -1,0 +1,9 @@
+AHA/ACC Chest Pain Evaluation Guidelines:
+- Acute chest pain with radiation to arm/jaw, diaphoresis, and nausea is high-risk for ACS.
+- Obtain 12-lead ECG within 10 minutes of presentation.
+- STEMI criteria: ST elevation in >=2 contiguous leads requires emergent reperfusion.
+- Initial treatment: aspirin 325mg, nitroglycerin, morphine if pain persists.
+- Troponin levels should be obtained at presentation and 3-6 hours after symptom onset.
+- Risk factors: smoking, hyperlipidemia, family history of premature CAD, hypertension.
+- HEART score helps stratify chest pain risk in emergency department.
+- Low-risk chest pain: non-exertional, pleuritic, positional, reproducible with palpation.

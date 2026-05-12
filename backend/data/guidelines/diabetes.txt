@@ -1,0 +1,8 @@
+ADA Standards of Care in Diabetes 2024 Key Recommendations:
+- Metformin is first-line therapy for type 2 diabetes.
+- HbA1c target: <7% for most adults, individualized for elderly.
+- Sulfonylureas (e.g., glibenclamide) carry risk of hypoglycemia, especially in elderly.
+- Hypoglycemia symptoms: sweating, tremor, confusion, dizziness, fatigue.
+- When HbA1c drops below 6.5% on sulfonylureas, consider dose reduction.
+- GLP-1 receptor agonists or SGLT2 inhibitors preferred for patients with cardiovascular disease.
+- Regular monitoring of renal function in patients on metformin.
